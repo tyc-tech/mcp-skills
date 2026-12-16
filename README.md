@@ -2,7 +2,7 @@
 
 > 面向行业场景的 AI Skill 集合，基于 T1.1 共 **162 个业务语义聚合 MCP Tool** 编排。
 >
-> 底层工具：[`conf/api-registry.yaml`](../../conf/api-registry.yaml)  ·  分层总表：[`docs/t1_1/tool-layers.md`](../../docs/t1_1/tool-layers.md)
+> [查看 CLI 工具目录及分层](https://github.com/tyc-tech/tyc-cli/blob/main/src/catalog.json)
 
 ## 工具分层（L0 / L1 / L2 / L3 + L2 优先 ★）
 
@@ -111,7 +111,7 @@ version: 1.0
 | `history` | 历史信息 | 18 | 历史工商/历史司法/历史投资 |
 | `executive` | 董监高 | 15 | 高管个人画像/控制企业/合作伙伴 |
 
-完整工具清单见 [`docs/t1_1/apis/README.md`](../../docs/t1_1/apis/README.md)。
+各工具的名称、分层和分类见 [CLI 工具目录](https://github.com/tyc-tech/tyc-cli/blob/main/src/catalog.json)。
 
 ## 输出格式说明（CLI 端）
 
@@ -145,7 +145,7 @@ T1.1 Skill 基于业务语义聚合层的 162 个工具编排。每个工具内�
 
 ## 与开源仓的关系
 
-本目录（`mcp_skills/t1_1/`）是 **apimcp 主仓真源**，对应的开源规划见 [`docs/opensource-plan.md`](../../docs/opensource-plan.md)：
+本目录（`mcp_skills/t1_1/`）是 **apimcp 主仓真源**，各目录对应的开源仓库如下：
 
 | 本目录 | 对应开源仓 | SKILL 数 |
 |-------|-----------|---------|
